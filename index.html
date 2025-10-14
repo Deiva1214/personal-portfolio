@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Deiva Prakhasini<span>.</span></h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+         <li><a href="#certificates">Certification</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+        
+      <h2><span>Hi, I'm Deiva Prakhasini </span></h2>
+      <p>Web Developer</p>
+      <a href="#contact" class="btn">About Me</a>
+      
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="about-container">
+       <img src="image/myself img.jpg" alt="Deiva Prakhasini Picture" class="profile-img" /> 
+
+    <h2>About Me</h2>
+    <p>Hi, I’m Deiva prakhasini , a passionate web developer  and designer with a love for building innovative and user-friendly websites and web applications.My goal is to deliver high-quality, scalable, and efficient web development projects that meet the needs of businesses and individuals alike.I possess strong problem-solving skills, enabling me to analyze complex issues, identify creative solutions, and drive effective results.
+    </p>
+    </div>
+
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <h3>Technical Skills</h3>
+    <div class="skills-grid">
+      <div class="skill-card">HTML5</div>
+      <div class="skill-card">CSS3</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">Responsive Design</div>
+      <div class="skill-card">Git & GitHub</div>
+      <div class="skill-card">Design</div>
+    </div>
+    <h3>Soft Skills</h3>
+    <ul class="soft-skills">
+      <li>communication</li>
+      <li>Teamwork</li>
+      <li>Time Management</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+  <!-----interest---->
+  <section id="interests" class="section">
+  <h2>Interests</h2>
+  <div class="interests-grid">
+    <!-- Interests -->
+    <div class="interests">
+      <h3>Interests</h3>
+      <ul>
+        <li>Web Development</li>
+        <li>UI/UX Design</li>
+      </ul>
+    </div>
+    <!-- Tools -->
+    <div class="tools">
+      <h3>Tools & Technologies</h3>
+      <ul>
+        <li>VS Code</li>
+        <li>Git & GitHub</li>
+        <li>Figma</li>
+        <li>Excel</li>
+        <li>PowerBI</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="section">
+    <h2>Certificates</h2>
+    <ul class="certificates-list">
+      <li>Python for beginners certificate - Simplilearn</li>
+      <li>Introduction to Frondend Development - Simplilearn </li>
+      <li>Getting started with Microsoft Excel - Coursera</li>
+    </ul>
+  </section>
+
+  <!-- INTERNSHIPS -->
+  <section id="internships" class="section">
+    <h2>Internship Experience</h2>
+    <div class="internship-card">
+      <h3>Python programming Intern - Internpe</h3>
+      <p>I made some fun projects using Python. I created a Tic Tac Toe game where you can play against the computer. I also built a digital clock that shows the current time. Another project is a Snake game where you control the snake to eat food and grow longer. I also developed a Connect 4 game, where two players take turns dropping discs to get four in a row. These projects helped me learn Python and how to make programs work.</p>
+    </div>
+        <div class="internship-card">
+      <h3>UI/UX Intern - Conigifyz</h3>
+      <p></p>
+ </div>
+
+    <div class="internship-card">
+      <h3>Software Development  intern - Codtech IT solution</h3>
+      <p>Worked with HTML, CSS, JavaScript to enhance features of internal tools and learned Agile methodology.</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Plant website</h3>
+        <p>A simple plant website  built with HTML, CSS </p>
+        <a href="https://deiva1214.github.io/plant-website/">LIVE DEMO</a>
+      </div>
+      <div class="project-card">
+        <h3>3D image slide</h3>
+        <p>A simple 3D image slide bulid with HTML,CSS,Animation.</p>
+        <a href="https://deiva1214.github.io/3D-slide/">LIVE DEMO</a>
+      </div>
+      <div class="project-card">
+        <h3>Registration website</h3>
+        <p>A simple Registration website bulid with Html,Css include name,rollno,password </p>
+        <a href="https://deiva1214.github.io/Registration-website/">LIVE DEMO</a>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio to showcase my work and skills.</p>
+        <a href="#">LIVE DEMO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="button" onclick="subscribe()">Send Message</button>
+      <p id="message" class="alert">Message sent successfully!</p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; <span id="year"></span> Deiva prakhasini| All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
